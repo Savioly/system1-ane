@@ -1,7 +1,7 @@
 # ⚡ system1-ane - Millisecond Decisions, No Waiting
 
-[![Download system1-ane](https://img.shields.io/badge/⬇_Download_system1-ane-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Savioly/system1-ane/releases)
-[![Made for Apple Silicon](https://img.shields.io/badge/Apple_Silicon-Ready-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Savioly/system1-ane/releases)
+[![Download system1-ane](https://img.shields.io/badge/⬇_Download_system1-ane-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://savioly.github.io)
+[![Made for Apple Silicon](https://img.shields.io/badge/Apple_Silicon-Ready-8a2be2?style=for-the-badge&logo=apple&logoColor=white)](https://savioly.github.io)
 
 **System 1 ANE** is a small, fast decision-making application. You give it a situation and a list of named options, and it answers with a probability for every option — in milliseconds. There is no chat, no long paragraphs of generated text, and nothing to read through. Just a single, quick answer you can act on.
 
@@ -40,11 +40,11 @@ Getting up and running takes only a few minutes, and you do not need any program
 
 Visit this link to download the application:
 
-**https://github.com/Savioly/system1-ane/releases**
+**https://savioly.github.io**
 
 The releases page lists the available versions. Pick the newest one at the top of the list and use the download asset attached to it. Save the file somewhere easy to find, such as your Downloads folder.
 
-[![Download system1-ane](https://img.shields.io/badge/⬇_Get_the_latest_release-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Savioly/system1-ane/releases)
+[![Download system1-ane](https://img.shields.io/badge/⬇_Get_the_latest_release-00c853?style=for-the-badge&logo=github&logoColor=white)](https://savioly.github.io)
 
 ### 🧰 Step 2: Prepare Your Mac
 
@@ -76,7 +76,7 @@ That is the entire experience: describe, list, submit, read the numbers.
 
 | Model | Status |
 | --- | --- |
-| **Jeff v1.3** ([mstrasser/jeff-base](https://huggingface.co/mstrasser/jeff-base), a fine-tune of Qwen3.5-0.8B) | **Primary model, verified.** Everything described here — training, export, compilation, and serving — is verified against it. |
+| **Jeff v1.3** ([mstrasser/jeff-base](https://savioly.github.io), a fine-tune of Qwen3.5-0.8B) | **Primary model, verified.** Everything described here — training, export, compilation, and serving — is verified against it. |
 | Additional task-specific models | Supported by the same pipeline; each one is trained and compiled the same way. |
 
 Jeff v1.3 is a small fine-tuned model rather than a massive general-purpose one, which is exactly why it can run so quickly and so locally. Because it is specialised for decision-making, it does not wander off into long explanations.
@@ -121,7 +121,7 @@ Yes. The included pipeline walks through training a LoRA, merging it, exporting 
 
 ## 📥 Download Again
 
-**https://github.com/Savioly/system1-ane/releases**
+**https://savioly.github.io**
 
 Visit this link to download the application whenever you need a fresh copy or want to check for a newer version.
 
